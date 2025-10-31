@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Menu</h2>
+<ul id="menu-list">
+    {% for item in items %}
+    <li data-id="{{ item.id }}">{{ item.name }} - ${{ item.price }}
+        <input type="number" min="1" value="1" class="quantity">
+        <button class="add-order">Add</button>
+    </li>
+    {% endfor %}
+</ul>
+{% endblock %}

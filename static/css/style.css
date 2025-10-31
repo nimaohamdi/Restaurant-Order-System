@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+header { background: #3958a7; color: white; padding: 10px; }
+nav a { color: white; margin-right: 10px; text-decoration: none; }
+main { padding: 20px; }
+button { cursor: pointer; }

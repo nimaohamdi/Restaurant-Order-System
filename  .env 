@@ -1,0 +1,4 @@
+FLASK_APP=app/main.py
+FLASK_ENV=development
+SECRET_KEY=your_secret_key_here
+DATABASE_URL=sqlite:///restaurant.db

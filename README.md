@@ -1,21 +1,21 @@
-Features
+# Restaurant Order System
 
-Singleton: Only one order manager exists.
+A simple restaurant order management system built with Python and Flask.
 
-Builder: Pizza customization with dough and toppings.
+## Features
+- Create, read, update, and delete orders
+- Manage menu items
+- User authentication (optional)
+- Responsive UI
 
-Factory Method: Flexible food creation.
+## Tech Stack
+- Python 3.x
+- Flask
+- SQLite (or any relational database)
+- HTML, CSS, JS (Frontend)
 
-Abstract Factory: Meal sets (Italian, Mexican) creation.
-
-Extensible: Easily add new foods or meal sets.
-
-GitHub Usage
-
-Create a repository named restaurant-order-system.
-
-Add this Python file (main.py).
-
-Include this README with instructions and design pattern explanation.
-
-Users can run python main.py to test the system.
+## Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/nimaohamdi/Restaurant-Order-System.git
+   cd Restaurant-Order-System

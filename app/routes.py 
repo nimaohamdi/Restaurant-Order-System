@@ -1,0 +1,24 @@
+from flask import Blueprint, request, jsonify
+from . import db
+from .models import MenuItem, Order, OrderItem
+
+main = Blueprint('main', __name__)
+
+@main.route('/menu', methods=['GET'])
+def get_menu():
+    items = MenuItem.query.all()
+    return jsonify([{'id': i.id, 'name': i.name, 'price': i.price} for i in items])
+
+@main.route('/order', methods=['POST'])
+def create_order():
+    data = request.json
+    order = Order()
+    db.session.add(order)
+    db.session.commit()
+
+    for item in data.get('items', []):
+        order_item = OrderItem(order_id=order.id, menu_item_id=item['menu_item_id'], quantity=item['quantity'])
+        db.session.add(order_item)
+
+    db.session.commit()
+    return jsonify({'order_id': order.id, 'status': order.status})
